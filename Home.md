@@ -13,4 +13,7 @@ The _controllers_ folder contains URL routing and form handling.
 
 ## Website structure
 There are two URL mounts for the two main sections of the website.
-More details of each mount are given in the URL section of this wiki.  
+More details of each mount are given in the URL section of this wiki.
+
+A user can sign up for an account, and then log in. Once logged in, they can access user-specific information.
+Basic information is displayed on the main page.
