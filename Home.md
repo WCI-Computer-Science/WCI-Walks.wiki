@@ -13,3 +13,4 @@ The _controllers_ folder contains URL routing and form handling.
 
 ## Website structure
 There are two URL mounts for the two main sections of the website.
+More details of each mount are given in the URL section of this wiki.  
