@@ -16,7 +16,7 @@ An error is displayed and the user stays on the page.
 
 ### /login
 The /users/login page allows a user to log in to their account by entering their credentials. It has the following behavior:
-1. User successfully logs in:
+1. User successfully logs in:  
 The user will be redirected to /users.
 2. User fails to log in:  
 An error is displayed and the user stays on the page.
