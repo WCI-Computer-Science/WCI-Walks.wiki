@@ -2,7 +2,7 @@
 ## Router in _userinfo.py_
 ### /
 The /users page allows a user to access their daily progress, personal statistics, and a form to log distance walked. It has the following behavior:
-1. User is logged in:  The user will be able to access their personal profile.
+1. User is logged in:  \nThe user will be able to access their personal profile.
 2. User is not logged in:  The user will be redirected to /users/login.
 
 ### /signup
