@@ -4,11 +4,11 @@
 The /users page allows a user to access their daily progress, personal statistics, and a form to log distance walked.
 It has the following behavior:
 1. User is logged in:  
-The user will be able to access their personal profile. If the user submits the distance form, the following occurs:
+The user will be able to access their personal profile. If the user submits the distance form, the following occurs:  
     a. The form is valid (a number n such that 0 < n <= 42):  
-    The distance is added to the database.
+    The distance is added to the database.  
     b. The form is invalid:  
-    An error is flashed.
+    An error is flashed.  
 2. User is not logged in:  
 The user will be redirected to /users/login with a flashed error.
 
