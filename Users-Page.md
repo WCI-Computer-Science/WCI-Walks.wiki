@@ -1,5 +1,5 @@
 # URL /users
-## Router in _userinfo.py_
+## Blueprint in _userinfo.py_
 ### /
 The /users page allows a user to access their daily progress, personal statistics, and a form to log distance walked.
 It has the following behavior:
