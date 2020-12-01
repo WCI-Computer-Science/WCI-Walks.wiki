@@ -18,7 +18,7 @@ They must be part of the wrdsb.ca google organization.
 If the user is already logged in, they will be redirected to /users.
 Once clicking on the login button, users will be redirected to /users/authorize.
 
-### /viewprofile/<username>
+### /viewprofile/\<username\>
 The /users/<username> page allows a logged-in user to see another person's basic walking statistics.
 If the user is not logged in, they will be redirected to /users/login.
 
