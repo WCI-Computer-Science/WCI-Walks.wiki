@@ -1,5 +1,5 @@
 # URL Page
-A description of each URL and its Blueprint is given on this page. All URLs are routed to a Blueprint.
+A description of each Blueprint and its URL is given on this page. All URLs are routed to a Blueprint.
 
 # index
 ## URL: /
