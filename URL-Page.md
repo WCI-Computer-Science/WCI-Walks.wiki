@@ -13,6 +13,9 @@ This page displays the site's privacy policy.
 ### /termsofservice
 This page displays the site's terms of service.
 
+### /contact
+This page displays WCI Computer Science Club's contact information.
+
 # users
 ## URL: /users
 ## Blueprint in _userinfo.py_
