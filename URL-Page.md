@@ -21,9 +21,9 @@ This page displays WCI Computer Science Club's contact information.
 ## Blueprint in _userinfo.py_
 ### /
 The /users page allows a user to access their daily progress, personal statistics, and a form to log distance walked.
-It has the following behavior:
+It has the following behaviour:
 1. User is logged in:  
-The user will be able to access their personal profile. If the user submits the distance form, the following occurs:  
+The user will be able to access their personal profile. If the user submits the distance from, the following occurs:  
     1. The form is valid (a number n such that 0 < n <= 42):  
     The distance is added to the database.
     2. The form is invalid:  
@@ -32,7 +32,7 @@ The user will be able to access their personal profile. If the user submits the 
 The user will be redirected to /users/login with a flashed error.
 
 ### /login
-The /users/login page allows a user to log in to their account with Google's Oauth 2.0 API.
+The /users/login page allows a user to log in to their account with Google's OAuth 2.0 API.
 They must be part of the wrdsb.ca google organization.
 If the user is already logged in, they will be redirected to /users.
 Once clicking on the login button, users will be redirected to /users/authorize.
@@ -48,7 +48,7 @@ The user will log in, and Google will send back an authentication code to /users
 
 ### /authorize/confirmlogin
 This page takes the code and swaps it for an authentication token, then verifies it and gets the user's information.
-It then has the following behavior:
+It then has the following behaviour:
 1. User has a verified email and is part of WRDSB's organization:  
 The user is logged in, the redirected to /users. If the user is not already in the database, it will automatically create a new account for them.
 2. User fails to log in:  
@@ -56,3 +56,27 @@ An error is flashed and the user is redirected back to /users/login.
 
 ### /logout
 The /users/logout page allows a user to log out of their account. It will log the user out of their account (resetting the cookie) and always redirects to the / home page.
+
+# admin
+## URL: /admin
+## Blueprint in _admin.py_
+All pages under this header check the table `admins`, and have the following behaviour:
+1. User is in admins and has the column valid set to TRUE, it returns the page
+2. Otherwise, it returns a 403 Forbidden error
+### /
+The / page returns a page of links linking to other admin pages.
+
+### /updatetotal
+The /updatetotal page triggers a program to re-calculate all assumed totals (user totals and the global total).
+
+### /getuserlist
+The /getuserlist page returns a JSON list of all usernames that contain the string from the argument `text`.
+
+### /searchforuser
+The /searchforuser page allows admins to search through all users.
+
+### /edituserdistances/<wrdsbusername>
+The /edituserdistances page allows admins to edit the distances that the user `wrdsbusername` has recorded
+
+### /deleteuser/<wrdsbusername>
+The /deleteuser page allows admins to delete any record of the user `wrdsbusername` from the tables `users` and `walks`. Anyone who meets all the conditions to access /admins cannot be deleted.
